@@ -995,7 +995,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "id": "9um391",
@@ -1233,7 +1234,8 @@
           "tr": "Özellik listesi",
           "en": "Feature list",
           "ar": "قائمة الميزات"
-        }
+        },
+        "stil": "yuzen"
       },
       "data": [
         {
@@ -4617,7 +4619,7 @@
       "local": "body",
       "desing": {
         "img": "guzellik-hizmet-spa.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "yuzen-gorsel",
         "name": {
           "tr": "Ön bilgilendirme",
@@ -4706,7 +4708,7 @@
       "name": "Değer İki Ton — üst yarısı renkli bölünmüş kartlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -4851,7 +4853,7 @@
       "local": "body",
       "desing": {
         "img": "guzellik-hero-salon.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "yuzen-gorsel",
         "name": {
           "tr": "Lila Studio",
